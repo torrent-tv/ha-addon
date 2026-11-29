@@ -1,3 +1,10 @@
+## 0.100.139
+
+### Patch Changes
+
+- Install proxy 2.107.114, which carries:
+  - Update dependencies: werift 0.29.0 -> 0.29.1; 3 package(s) changed in the lock file.
+
 ## 0.100.138
 
 ### Patch Changes
