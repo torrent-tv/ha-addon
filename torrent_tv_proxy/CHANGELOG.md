@@ -1,3 +1,9 @@
+## 0.100.141
+
+### Patch Changes
+
+- Update dependencies: none directly; 5 package(s) changed in the lock file.
+
 ## 0.100.140
 
 ### Patch Changes
