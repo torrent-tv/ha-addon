@@ -1,3 +1,11 @@
+## 0.100.142
+
+### Patch Changes
+
+- Install proxy 2.107.116, which carries:
+  - Update dependencies: node-datachannel 0.33.6 -> 0.33.7; 15 package(s) changed in the lock file.
+  - Update dependencies: werift 0.29.1 -> 0.29.2; 3 package(s) changed in the lock file.
+
 ## 0.100.141
 
 ### Patch Changes
