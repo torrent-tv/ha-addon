@@ -1,3 +1,10 @@
+## 0.100.148
+
+### Patch Changes
+
+- Install proxy 2.107.119, which carries:
+  - Update dependencies: @fastify/helmet 13.2.0 -> 13.2.1, undici 7.30.3 -> 7.30.5; 4 package(s) changed in the lock file.
+
 ## 0.100.147
 
 ### Patch Changes
