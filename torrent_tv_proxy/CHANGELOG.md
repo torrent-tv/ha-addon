@@ -1,3 +1,10 @@
+## 0.100.152
+
+### Patch Changes
+
+- Install proxy 2.107.121, which carries:
+  - Update dependencies: none directly; 1 package(s) changed in the lock file.
+
 ## 0.100.151
 
 ### Patch Changes
