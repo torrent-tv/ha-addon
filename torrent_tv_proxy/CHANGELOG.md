@@ -1,3 +1,10 @@
+## 0.100.160
+
+### Patch Changes
+
+- Install proxy 2.107.125, which carries:
+  - Update dependencies: werift 0.29.3 -> 0.29.4, @biomejs/biome 2.6.10 -> 2.6.11, @changesets/cli 3.1.0 -> 3.2.0; 16 package(s) changed in the lock file.
+
 ## 0.100.159
 
 ### Patch Changes
