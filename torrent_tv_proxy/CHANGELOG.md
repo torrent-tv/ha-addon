@@ -1,3 +1,9 @@
+## 0.100.161
+
+### Patch Changes
+
+- Update dependencies: @changesets/cli 3.1.0 -> 3.2.0; 2 package(s) changed in the lock file.
+
 ## 0.100.160
 
 ### Patch Changes
