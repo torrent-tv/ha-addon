@@ -1,3 +1,10 @@
+## 0.100.163
+
+### Patch Changes
+
+- Install proxy 2.107.127, which carries:
+  - The torrent worker memory line now counts the peers of every live torrent by transport and by state, so a peer the thread keeps without a wire can be seen.
+
 ## 0.100.162
 
 ### Patch Changes
