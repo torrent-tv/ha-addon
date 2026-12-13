@@ -1,3 +1,10 @@
+## 0.100.170
+
+### Patch Changes
+
+- Install proxy 2.107.133, which carries:
+  - A copied track is again prepared in stretches longer than one segment where the measured open allows it, instead of starting the encoder once per segment.
+
 ## 0.100.169
 
 ### Patch Changes
