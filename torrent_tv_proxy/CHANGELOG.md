@@ -1,3 +1,10 @@
+## 0.100.168
+
+### Patch Changes
+
+- Install proxy 2.107.131, which carries:
+  - Update dependencies: @silentbot1/nat-api 0.4.9 -> 0.4.10; 2 package(s) changed in the lock file.
+
 ## 0.100.167
 
 ### Patch Changes
