@@ -1,3 +1,10 @@
+## 0.100.166
+
+### Patch Changes
+
+- Install proxy 2.107.129, which carries:
+  - Price an encoder start with the road its run will be given, so the plan keeps a young run until it writes its segment.
+
 ## 0.100.165
 
 ### Patch Changes
