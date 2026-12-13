@@ -1,3 +1,10 @@
+## 0.100.167
+
+### Patch Changes
+
+- Install proxy 2.107.130, which carries:
+  - A torrent no longer starts more outgoing connections than its connection limit leaves room for, counting the ones still connecting, which stops the memory growth of a long peer queue dialled at once.
+
 ## 0.100.166
 
 ### Patch Changes
