@@ -1,3 +1,10 @@
+## 0.100.176
+
+### Patch Changes
+
+- Install proxy 2.107.138, which carries:
+  - The torrent worker stops re-dialling an address that failed a whole retry round until a tracker, DHT or PEX reports it again, so the dial queue no longer grows during a pause.
+
 ## 0.100.175
 
 ### Patch Changes
