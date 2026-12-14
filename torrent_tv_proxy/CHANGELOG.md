@@ -1,3 +1,10 @@
+## 0.100.171
+
+### Patch Changes
+
+- Install proxy 2.107.134, which carries:
+  - Mark the proxy unavailable and exit after an unexpected torrent worker exit so its supervisor can restart it.
+
 ## 0.100.170
 
 ### Patch Changes
