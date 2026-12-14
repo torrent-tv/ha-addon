@@ -1,3 +1,10 @@
+## 0.100.172
+
+### Patch Changes
+
+- Install proxy 2.107.135, which carries:
+  - A peer that the torrent removes is no longer dialled later, so its uTP connection no longer stays open with no peer holding it.
+
 ## 0.100.171
 
 ### Patch Changes
