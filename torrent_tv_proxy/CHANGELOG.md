@@ -1,3 +1,10 @@
+## 0.100.178
+
+### Patch Changes
+
+- Install proxy 2.107.139, which carries:
+  - Update dependencies: fastify 5.12.9 -> 5.12.10; 4 package(s) changed in the lock file.
+
 ## 0.100.177
 
 ### Patch Changes
