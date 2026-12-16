@@ -1,3 +1,10 @@
+## 0.101.3
+
+### Patch Changes
+
+- Install proxy 2.108.2, which carries:
+  - Open the soundtrack with the session for every admitted viewer, including one whose page already stated a position.
+
 ## 0.101.2
 
 ### Patch Changes
