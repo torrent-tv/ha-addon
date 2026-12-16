@@ -96,12 +96,33 @@ closure() {
   node "$ADDON/self-contained.cjs" "$ADDON/package-lock.json" @torrent-tv/proxy
 }
 
-image() {
+image() (
   # The image installs the proxy with `npm ci` from package-lock.json and checks it in its
   # last stage (`torrent-tv-proxy --help`): a build that succeeds installed the locked
   # proxy and loaded its native modules. It does not start the proxy.
-  docker build --build-arg BUILD_VERSION=ci "$ADDON"
-}
+  local image_id_file image_id healthcheck
+  image_id_file=$(mktemp)
+  trap 'rm -f "$image_id_file"' EXIT
+  docker build --iidfile "$image_id_file" --build-arg BUILD_VERSION=ci "$ADDON"
+  image_id=$(cat "$image_id_file")
+  healthcheck=$(docker image inspect --format '{{json .Config.Healthcheck}}' "$image_id")
+  node - "$healthcheck" <<'NODE'
+const assert = require("node:assert/strict");
+const healthcheck = JSON.parse(process.argv[2]);
+assert.ok(healthcheck, "the built image must declare a Docker health check");
+assert.deepEqual(healthcheck.Test, [
+  "CMD", "node", "-e",
+  "fetch('http://127.0.0.1:9090/healthz').then((r)=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+]);
+// Docker reports durations in nanoseconds. Match the Dockerfile and OpenSpec.
+const nanosecondsPerSecond = 1_000_000_000;
+assert.equal(healthcheck.Interval, 30 * nanosecondsPerSecond);
+assert.equal(healthcheck.Timeout, 5 * nanosecondsPerSecond);
+assert.equal(healthcheck.StartPeriod, 240 * nanosecondsPerSecond);
+assert.equal(healthcheck.Retries, 3);
+console.log("The built image declares the expected Docker health check");
+NODE
+)
 
 # Helpers of the self-tests of every check below. isolate_git clears every variable that points git at a
 # repository (`git rev-parse --local-env-vars`: GIT_DIR, GIT_OBJECT_DIRECTORY, GIT_COMMON_DIR, ...), so that

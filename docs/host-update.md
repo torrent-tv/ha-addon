@@ -50,6 +50,30 @@ shows the proxy version it installed, which is `dependencies` of
 `torrent_tv_proxy/package.json` at that add-on version. They are two different
 numbers.
 
+## Watchdog and recovery
+
+Enable **Watchdog** on the installed add-on's page in Home Assistant. The
+image's Docker health check requests `http://127.0.0.1:9090/healthz`. The
+launcher requires port 9090, so the probe addresses the same listener.
+Supervisor restarts the add-on when Docker reports it unhealthy and Watchdog
+is enabled. Selecting **Stop** manually suppresses Watchdog recovery.
+See [Supervisor 2026.12.2](https://github.com/home-assistant/supervisor/blob/2026.12.2/supervisor/apps/app.py#L2199-L2212).
+
+Read the running container's probe definition and latest health result:
+
+```bash
+ssh ha 'sudo docker inspect --format "{{json .Config.Healthcheck}}" app_b34a1737_torrent_tv_proxy'
+ssh ha 'sudo docker inspect --format "{{json .State.Health}}" app_b34a1737_torrent_tv_proxy'
+```
+
+For a controlled recovery check, confirm the proxy is healthy and registered
+before inducing a health failure. Record when Docker reports `unhealthy`,
+when Supervisor restarts the container, and when the restarted proxy returns
+to `healthy` and registers again. Compare events from the same observation
+window to measure the time from failure to renewed registration.
+
+## Encoder selection
+
 Which encoder the proxy chose is in the add-on log:
 `hwaccel: using hardware encoder …`, or
 `… failed the HLS keyframe-alignment test; skipping` followed by

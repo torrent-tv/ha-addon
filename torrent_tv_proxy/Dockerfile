@@ -82,4 +82,9 @@ RUN ln -s ../lib/node_modules/@torrent-tv/proxy/bin/cli.js /usr/local/bin/torren
  && chmod a+x /run.sh \
  && torrent-tv-proxy --help > /dev/null
 
+# The startup allowance follows the Home Assistant observation in OpenSpec
+# (watchdog-proxy-health/design.md).
+HEALTHCHECK --interval=30s --timeout=5s --start-period=240s --retries=3 \
+  CMD ["node", "-e", "fetch('http://127.0.0.1:9090/healthz').then((r)=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+
 CMD [ "/run.sh" ]
