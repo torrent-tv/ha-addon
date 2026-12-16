@@ -1,3 +1,10 @@
+## 0.101.0
+
+### Minor Changes
+
+- Install proxy 2.108.0, which carries:
+  - The proxy now takes its id from its own Ed25519 key, proves it to the server on the tunnel, and no longer registers over HTTP or accepts `--id`.
+
 ## 0.100.181
 
 ### Patch Changes
