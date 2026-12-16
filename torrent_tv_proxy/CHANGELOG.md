@@ -1,3 +1,9 @@
+## 0.101.10
+
+### Patch Changes
+
+- Declare a native Docker health check so the Home Assistant Supervisor Watchdog can restart an unhealthy proxy.
+
 ## 0.101.9
 
 ### Patch Changes
