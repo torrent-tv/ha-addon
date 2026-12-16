@@ -1,3 +1,10 @@
+## 0.101.2
+
+### Patch Changes
+
+- Install proxy 2.108.1, which carries:
+  - Open the viewer's soundtrack output when the session opens, keep an output's header when its first piece is published, and say why an encoder was not made or a file request is held.
+
 ## 0.101.1
 
 ### Patch Changes
