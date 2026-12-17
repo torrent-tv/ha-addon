@@ -1,3 +1,10 @@
+## 0.101.6
+
+### Patch Changes
+
+- Install proxy 2.108.4, which carries:
+  - Archive the finished OpenSpec changes of the torrent worker dial queue.
+
 ## 0.101.5
 
 ### Patch Changes
