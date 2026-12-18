@@ -1,3 +1,10 @@
+## 0.101.11
+
+### Patch Changes
+
+- Install proxy 2.108.6, which carries:
+  - Report a file that ends on a piece boundary as fully downloaded once all of its pieces are held, and read residence from the piece store only.
+
 ## 0.101.10
 
 ### Patch Changes
