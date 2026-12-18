@@ -1,3 +1,9 @@
+## 0.101.9
+
+### Patch Changes
+
+- Update dependencies: none directly; 1 package(s) changed in the lock file.
+
 ## 0.101.8
 
 ### Patch Changes
