@@ -1,3 +1,10 @@
+## 0.101.8
+
+### Patch Changes
+
+- Install proxy 2.108.5, which carries:
+  - Update dependencies: none directly; 2 package(s) changed in the lock file.
+
 ## 0.101.7
 
 ### Patch Changes
