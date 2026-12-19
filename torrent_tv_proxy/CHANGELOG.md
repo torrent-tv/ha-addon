@@ -1,3 +1,10 @@
+## 0.101.25
+
+### Patch Changes
+
+- Install proxy 2.108.21, which carries:
+  - The start forecast no longer charges a copied film's run the whole file length before its answer, so the wait it shows for a film copied as its original is no longer hours long.
+
 ## 0.101.24
 
 ### Patch Changes
