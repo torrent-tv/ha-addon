@@ -1,3 +1,10 @@
+## 0.101.21
+
+### Patch Changes
+
+- Install proxy 2.108.18, which carries:
+  - The start forecast takes the next fragment from the player's own loader and no longer refuses a page that trims its request history, so the first-frame wait is priced instead of unavailable.
+
 ## 0.101.20
 
 ### Patch Changes
