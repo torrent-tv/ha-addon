@@ -1,3 +1,10 @@
+## 0.101.29
+
+### Patch Changes
+
+- Install proxy 2.108.26, which carries:
+  - The proxy keeps the decode cost and each encoder's calibration in its state directory and uses them on the next start of the same version on the same host instead of measuring them again; a new version measures them again.
+
 ## 0.101.28
 
 ### Patch Changes
