@@ -1,3 +1,10 @@
+## 0.101.13
+
+### Patch Changes
+
+- Install proxy 2.108.7, which carries:
+  - The proxy now counts the time the viewer's browser itself takes to read and buffer each piece of the film, as that browser measured it, when it decides that playback can start without a stop.
+
 ## 0.101.12
 
 ### Patch Changes
