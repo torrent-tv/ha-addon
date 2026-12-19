@@ -1,3 +1,10 @@
+## 0.101.22
+
+### Patch Changes
+
+- Install proxy 2.108.19, which carries:
+  - The start forecast refuses a fragment the page loader passed when the page holds none of it, and names a fragment the forecast does not place.
+
 ## 0.101.21
 
 ### Patch Changes
