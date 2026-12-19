@@ -1,3 +1,11 @@
+## 0.101.31
+
+### Patch Changes
+
+- Install proxy 2.108.28, which carries:
+  - Tail repeat counts a block as received only when it has the complete expected
+    length, including the short last block. The download forecast uses the same check.
+
 ## 0.101.30
 
 ### Patch Changes
