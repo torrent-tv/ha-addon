@@ -1,3 +1,10 @@
+## 0.101.15
+
+### Patch Changes
+
+- Install proxy 2.108.8, which carries:
+  - Update dependencies: ws 8.23.3 -> 8.23.4; 2 package(s) changed in the lock file.
+
 ## 0.101.14
 
 ### Patch Changes
