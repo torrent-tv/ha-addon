@@ -1,3 +1,9 @@
+## 0.101.14
+
+### Patch Changes
+
+- Update dependencies: none directly; 1 package(s) changed in the lock file.
+
 ## 0.101.13
 
 ### Patch Changes
