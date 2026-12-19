@@ -1,3 +1,10 @@
+## 0.101.18
+
+### Patch Changes
+
+- Install proxy 2.108.16, which carries:
+  - The start forecast now charges each encoder run its admission, its copy and one opening, and says which fact it lacks instead of counting it as zero.
+
 ## 0.101.17
 
 ### Patch Changes
