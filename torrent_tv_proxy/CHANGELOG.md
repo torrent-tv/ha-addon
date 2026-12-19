@@ -1,3 +1,11 @@
+## 0.101.26
+
+### Patch Changes
+
+- Install proxy 2.108.23, which carries:
+  - The start forecast now shares the processor, the copy of encoder input and its memory between the picture and the soundtrack, so the wait it shows no longer counts each of them as if it had the machine to itself.
+  - The start forecast reads encoder-input memory from the encoder inputs themselves, so a run waits for exactly the memory it would be charged and is released when its input is.
+
 ## 0.101.25
 
 ### Patch Changes
