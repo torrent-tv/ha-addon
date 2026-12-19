@@ -1,3 +1,11 @@
+## 0.101.17
+
+### Patch Changes
+
+- Install proxy 2.108.15, which carries:
+  - The proxy now reads the requests the page reports it has released and logs when each one opens and ends.
+  - The playback forecast now schedules the viewer's link from the requests the page has released, serving a ready fragment before one that is not yet made or asked for.
+
 ## 0.101.16
 
 ### Patch Changes
