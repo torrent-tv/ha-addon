@@ -1,3 +1,10 @@
+## 0.101.23
+
+### Patch Changes
+
+- Install proxy 2.108.20, which carries:
+  - The start forecast of a film with many tail pieces takes milliseconds instead of seconds, so the add-on no longer restarts while the viewer waits.
+
 ## 0.101.22
 
 ### Patch Changes
