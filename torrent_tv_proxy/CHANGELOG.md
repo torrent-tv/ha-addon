@@ -1,3 +1,10 @@
+## 0.101.20
+
+### Patch Changes
+
+- Install proxy 2.108.17, which carries:
+  - Changeset checks accept a description that is simple and short, not only one sentence.
+
 ## 0.101.19
 
 ### Patch Changes
