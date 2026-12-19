@@ -1,3 +1,14 @@
+## 0.101.16
+
+### Patch Changes
+
+- Install proxy 2.108.13, which carries:
+  - A video whose first frame is shown after 0 s, such as an MP4 with a delayed first frame and no edit list, now opens instead of being refused at its first segment.
+  - A Matroska video whose sound block comes before its first picture now starts its timeline at the picture, so its first segment is accepted.
+  - An AVI whose video stream starts after 0 now starts its timeline at the picture, so its first segment is accepted.
+  - An MPEG program stream whose sound starts before its picture now starts its timeline at the picture, so its first segment is accepted.
+  - A video read through ffprobe whose sound starts before its picture now starts its timeline at the picture, so its first segment is accepted.
+
 ## 0.101.15
 
 ### Patch Changes
