@@ -1,3 +1,9 @@
+## 0.101.19
+
+### Patch Changes
+
+- Changeset checks accept a description that is simple and short, not only one sentence.
+
 ## 0.101.18
 
 ### Patch Changes
