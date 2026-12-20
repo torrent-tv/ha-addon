@@ -1,3 +1,10 @@
+## 0.101.34
+
+### Patch Changes
+
+- Install proxy 2.108.31, which carries:
+  - A proxy whose connection to the server stopped answering now notices and reconnects by itself, without interrupting a film that is playing.
+
 ## 0.101.33
 
 ### Patch Changes
