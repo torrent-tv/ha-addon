@@ -68,8 +68,10 @@ What is specific to the add-on, and its OpenSpec change:
 - The `version` job writes the version into `torrent_tv_proxy/package.json`, the
   lock, the `CHANGELOG.md` entry and the `version:` line of `config.yaml`. The
   checks of a commit are `scripts/check.sh`: `tools`, `pins`, `config`, `closure`,
-  `image`, and the add-on linter runs. A pull request is also checked by `copies`,
-  `changeset-format` and `changesets-selftest` of the same script. Every commit is also checked by
+  `image`, and the add-on linter runs. A pull request is also checked by `copies`
+  (no copy of a commit on `main`), `changeset-format` (every changeset it adds is plain text),
+  `commit-changesets` (refuses a commit that adds no changeset, a commit of only `openspec/` and changeset files, and a merge commit; `.githooks/pre-push`
+  runs it before a push) and `changesets-selftest` (all three and the hook on bad input) of the same script. Every commit is also checked by
   `workflow-pins` (every action, image, Node version and npm or docker install in a workflow is an exact
   version), `workflow-tokens` (the dependency job `update` gives no token to package code, and each job
   that pushes holds the App token with the permissions it needs, listed in `WORKFLOW_PUSHES`; it reads the

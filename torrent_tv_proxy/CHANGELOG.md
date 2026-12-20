@@ -1,3 +1,9 @@
+## 0.101.40
+
+### Patch Changes
+
+- A pull request whose commit carries no changeset, or only an archive, a spec or a changeset, is now refused, so no change reaches a release without its note and its code.
+
 ## 0.101.39
 
 ### Patch Changes
