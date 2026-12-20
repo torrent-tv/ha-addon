@@ -1,3 +1,10 @@
+## 0.101.38
+
+### Patch Changes
+
+- Install proxy 2.108.35, which carries:
+  - The release no longer stops when a version on npm was published from a commit that main no longer has.
+
 ## 0.101.37
 
 ### Patch Changes
