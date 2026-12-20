@@ -1,3 +1,10 @@
+## 0.101.35
+
+### Patch Changes
+
+- Install proxy 2.108.32, which carries:
+  - A proxy with a key that replaces a connection to the server that stopped answering keeps the old connection until the replacement has answered a ping, and a viewer cannot make it write a log line for every hint.
+
 ## 0.101.34
 
 ### Patch Changes
