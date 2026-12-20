@@ -1,3 +1,10 @@
+## 0.101.39
+
+### Patch Changes
+
+- Install proxy 2.108.36, which carries:
+  - A pull request whose commit carries no changeset is now refused, so no change reaches a release without its note.
+
 ## 0.101.38
 
 ### Patch Changes
