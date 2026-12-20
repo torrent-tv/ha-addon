@@ -1,3 +1,10 @@
+## 0.101.32
+
+### Patch Changes
+
+- Install proxy 2.108.29, which carries:
+  - The OpenSpec change that removes the proxy display name is archived and its requirement is part of the main specs.
+
 ## 0.101.31
 
 ### Patch Changes
