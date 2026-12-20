@@ -66,19 +66,12 @@ What is specific to the add-on, and its OpenSpec change:
 - Changesets live in `torrent_tv_proxy/.changeset/` (`npx changeset` there), with
   front matter `"torrent-tv-ha-addon"`.
 - The `version` job writes the version into `torrent_tv_proxy/package.json`, the
-  lock, the `CHANGELOG.md` entry and the `version:` line of `config.yaml`. The
-  checks of a commit are `scripts/check.sh`: `tools`, `pins`, `config`, `closure`,
-  `image`, and the add-on linter runs. A pull request is also checked by `copies`
-  (no copy of a commit on `main`), `changeset-format` (every changeset it adds is plain text),
-  `commit-changesets` (refuses a commit that adds no changeset, a commit of only `openspec/` and changeset files, and a merge commit; `.githooks/pre-push`
-  runs it before a push) and `changesets-selftest` (all three and the hook on bad input) of the same script. Every commit is also checked by
-  `workflow-pins` (every action, image, Node version and npm or docker install in a workflow is an exact
-  version), `workflow-tokens` (the dependency job `update` gives no token to package code, and each job
-  that pushes holds the App token with the permissions it needs, listed in `WORKFLOW_PUSHES`; it reads the
-  workflows with the yq that `yq-install` installs at `YQ_VERSION`, its SHA-256 checked against the digest in
-  `check.sh`), `commit-msg-bot` (the dependency job runs the commit-msg hook on each commit
-  it prepares), `workflow-refs` (the checkouts of the dependency job `update` are at `main`, so a run
-queued behind another starts from the tip of `main`), `workflow-selftest` (all four on bad input).
+  lock, the `CHANGELOG.md` entry and the `version:` line of `config.yaml`. CI checks the
+  product with `scripts/check.sh`: `tools`, `config`, `closure`, `image`, with the
+  add-on linter, and a pull request adds a changeset. Branch and commit names are checked
+  by the GitHub rulesets; the agent checks run in the agents' hook. The dependency job
+  checks the message of each commit the App prepares with `scripts/commit-msg.sh` (the App
+  bypasses the rulesets), and `test/commit-msg.test.js` tests its rules.
 - `.github/workflows/dependencies.yml` runs daily at 03:27 UTC and on
   `workflow_dispatch` (the proxy's release starts it with `proxy-version=<version>`).
   Before it installs a proxy version it waits until npm serves it
