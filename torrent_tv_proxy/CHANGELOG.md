@@ -1,3 +1,10 @@
+## 0.101.49
+
+### Patch Changes
+
+- Install proxy 2.108.44, which carries:
+  - A film whose download is slow now shows how long until playback can start, instead of showing no time at all while the rest of the film is still being located.
+
 ## 0.101.48
 
 ### Patch Changes
