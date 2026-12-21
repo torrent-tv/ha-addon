@@ -1,3 +1,10 @@
+## 0.101.48
+
+### Patch Changes
+
+- Install proxy 2.108.43, which carries:
+  - Update dependencies: none directly; 1 package(s) changed in the lock file.
+
 ## 0.101.47
 
 ### Patch Changes
