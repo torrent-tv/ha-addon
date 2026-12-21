@@ -1,3 +1,10 @@
+## 0.101.46
+
+### Patch Changes
+
+- Install proxy 2.108.42, which carries:
+  - A QuickTime .mov file whose frames are stored ahead of their display order now plays: the proxy reads the frame display offsets as signed numbers, as ffmpeg does, instead of putting some frames billions of ticks late, and logs a line when it meets such offsets.
+
 ## 0.101.45
 
 ### Patch Changes
