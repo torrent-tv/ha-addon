@@ -1,3 +1,11 @@
+## 0.101.50
+
+### Patch Changes
+
+- Install proxy 2.108.46, which carries:
+  - A film whose sound is in a format the proxy has no sample of, such as WMA Pro, now gets the start-up time of its sound measured on the opened file, so the page no longer waits for measurements that never arrive.
+  - The last part of a film is no longer refused when its sound ends a fraction of a second before the length the file declares, so the film plays to its end.
+
 ## 0.101.49
 
 ### Patch Changes
