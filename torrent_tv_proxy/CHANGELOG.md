@@ -1,3 +1,12 @@
+## 0.101.53
+
+### Patch Changes
+
+- Install proxy 2.108.50, which carries:
+  - A film with a very large number of pieces in its last part no longer makes the forecast of the playback start fail.
+  - The log now says how many repeats of a line it left out when that line stops being repeated or the proxy stops, so the counts always add up.
+  - A file name or other outside text can no longer fake a log line or change a terminal: unsafe characters are written as visible escapes and each later line of a multi-line message starts with a bar.
+
 ## 0.101.52
 
 ### Patch Changes
