@@ -1,3 +1,13 @@
+## 0.101.55
+
+### Patch Changes
+
+- Install proxy 2.108.58, which carries:
+  - The playback start forecast no longer says the measurements are unavailable while the sound waits for the picture's first timestamps or for its own track.
+  - The playback start forecast no longer says the measurements are unavailable after a seek or a progress read: the proxy sizes its own answers instead of asking the page for them.
+  - The playback start forecast no longer says the measurements are unavailable when the page reports that it dropped a request key.
+  - A film with WMA Pro sound no longer stops with an error on a piece of sound that ends a run, and its sound is no longer placed 85 milliseconds early.
+
 ## 0.101.54
 
 ### Patch Changes
