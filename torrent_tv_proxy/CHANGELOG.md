@@ -1,3 +1,13 @@
+## 0.101.54
+
+### Patch Changes
+
+- Install proxy 2.108.54, which carries:
+  - The share of the machine the encoders get is now read over the time the processor counters themselves cover, so a reading taken a moment late is no longer thrown away as over 100% and the start-up forecast keeps its processor input.
+  - The proxy keeps one reading of the machine's load whether or not an encoder is running, so the start-up forecast no longer loses its processor input for a few seconds after a seek, and the proxy now logs once when that input becomes unknown or known again.
+  - The start-up forecast counts the memory the proxy would grant to the next encoder input, so it no longer reports the start time as unknown in the moments between two inputs.
+  - After a seek, the start-up forecast counts the stream the page stopped for that seek as released when the proxy answered the seek, so the page keeps showing a start time while it waits.
+
 ## 0.101.53
 
 ### Patch Changes
