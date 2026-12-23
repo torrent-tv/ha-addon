@@ -1,3 +1,11 @@
+## 0.101.63
+
+### Patch Changes
+
+- Install proxy 2.108.67, which carries:
+  - Report tunnel, data-channel and WebRTC failures and uncaught worker errors at warning or error level. Give host load and the torrent worker independent loop-delay windows, remove shared loop-delay readings from data-channel response logs, and use one rotation implementation for proxy and browser log files.
+  - Validate browser delivery measurements so missing or invalid values do not appear as real readings.
+
 ## 0.101.62
 
 ### Patch Changes
