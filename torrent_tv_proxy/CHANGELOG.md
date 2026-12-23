@@ -1,3 +1,10 @@
+## 0.101.61
+
+### Patch Changes
+
+- Install proxy 2.108.64, which carries:
+  - Update dependencies: @biomejs/biome 2.6.11 -> 2.6.12; 13 package(s) changed in the lock file.
+
 ## 0.101.60
 
 ### Patch Changes
