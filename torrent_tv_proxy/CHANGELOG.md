@@ -1,3 +1,11 @@
+## 0.101.60
+
+### Patch Changes
+
+- Install proxy 2.108.63, which carries:
+  - A viewer who seeked before the film opened, or whose proxy restarted, no longer waits for ever on a playback estimate that never arrives: the proxy now takes the page's current viewing from the start of a session, and its log says when it refuses an estimate request from an older one.
+  - A viewer name or a request id sent with the start of a session can no longer add a false line to the proxy's log: the timing line of the start writes both with their control characters escaped.
+
 ## 0.101.59
 
 ### Patch Changes
