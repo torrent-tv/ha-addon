@@ -1,3 +1,10 @@
+## 0.101.58
+
+### Patch Changes
+
+- Install proxy 2.108.60, which carries:
+  - The encoder's speed no longer counts the time a run spends starting up as slow encoding, so the start forecast and the learned encoder costs are no longer too pessimistic; the first piece of a run is logged as holding that start, and a sound-only run's first piece gives a speed with the start taken off.
+
 ## 0.101.57
 
 ### Patch Changes
