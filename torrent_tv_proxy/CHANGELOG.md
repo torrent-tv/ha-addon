@@ -1,3 +1,10 @@
+## 0.101.67
+
+### Patch Changes
+
+- Install proxy 2.108.70, which carries:
+  - Observe genuine pending first-segment range merge forecasts at the owner edge even when a progress request cannot catch the synchronous operation.
+
 ## 0.101.66
 
 ### Patch Changes
