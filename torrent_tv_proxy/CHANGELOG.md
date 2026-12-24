@@ -1,3 +1,10 @@
+## 0.101.64
+
+### Patch Changes
+
+- Install proxy 2.108.68, which carries:
+  - The proxy records work it can measure while preparing a video to play and leaves the total opening time unknown when required measurements are missing.
+
 ## 0.101.63
 
 ### Patch Changes
