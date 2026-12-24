@@ -1,3 +1,10 @@
+## 0.101.69
+
+### Patch Changes
+
+- Install proxy 2.108.72, which carries:
+  - Keep the opening forecast independent of the operation being measured, with compatible work and missing required inputs reported by their owners.
+
 ## 0.101.68
 
 ### Patch Changes
