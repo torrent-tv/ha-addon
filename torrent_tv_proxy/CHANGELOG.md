@@ -1,3 +1,10 @@
+## 0.101.70
+
+### Patch Changes
+
+- Install proxy 2.108.73, which carries:
+  - The proxy now works out when the chosen subtitles will be ready.
+
 ## 0.101.69
 
 ### Patch Changes
