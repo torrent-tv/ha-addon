@@ -1,3 +1,10 @@
+## 0.101.65
+
+### Patch Changes
+
+- Install proxy 2.108.69, which carries:
+  - Expose compatible, measured opening range work while the current priority-map pass has it queued, not only during its own yield.
+
 ## 0.101.64
 
 ### Patch Changes
