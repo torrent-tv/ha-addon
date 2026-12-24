@@ -1,3 +1,10 @@
+## 0.101.71
+
+### Patch Changes
+
+- Install proxy 2.108.74, which carries:
+  - Keep the proxy responsive when reading unusual chapter titles and container metadata.
+
 ## 0.101.70
 
 ### Patch Changes
