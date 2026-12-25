@@ -1,3 +1,10 @@
+## 0.103.1
+
+### Patch Changes
+
+- Install proxy 2.111.1, which carries:
+  - The proxy's log now more often says how long the first pieces of picture and sound can take, because it no longer waits for observations of work that cannot delay them.
+
 ## 0.103.0
 
 ### Minor Changes
