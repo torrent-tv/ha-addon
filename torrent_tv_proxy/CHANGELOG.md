@@ -1,3 +1,10 @@
+## 0.103.2
+
+### Patch Changes
+
+- Install proxy 2.111.2, which carries:
+  - The player no longer starts before a part of the film it already knows will come later has arrived.
+
 ## 0.103.1
 
 ### Patch Changes
