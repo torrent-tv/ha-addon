@@ -1,3 +1,10 @@
+## 0.102.1
+
+### Patch Changes
+
+- Install proxy 2.110.1, which carries:
+  - A torrent with many videos, soundtracks and subtitle files opens faster.
+
 ## 0.102.0
 
 ### Minor Changes
