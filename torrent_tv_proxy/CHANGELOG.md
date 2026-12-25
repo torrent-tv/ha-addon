@@ -1,3 +1,10 @@
+## 0.101.75
+
+### Patch Changes
+
+- Install proxy 2.108.78, which carries:
+  - Unusual file names and subtitle text no longer delay playback, and tracker passkeys stay out of the log.
+
 ## 0.101.74
 
 ### Patch Changes
