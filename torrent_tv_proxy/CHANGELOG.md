@@ -1,3 +1,10 @@
+## 0.102.2
+
+### Patch Changes
+
+- Install proxy 2.110.2, which carries:
+  - Reading a film takes the proxy less work.
+
 ## 0.102.1
 
 ### Patch Changes
