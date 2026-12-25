@@ -1,3 +1,10 @@
+## 0.101.72
+
+### Patch Changes
+
+- Install proxy 2.108.75, which carries:
+  - After a seek, subtitles inside the video are read from the new place at once, so the film no longer waits minutes for them.
+
 ## 0.101.71
 
 ### Patch Changes
