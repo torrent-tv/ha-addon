@@ -1,3 +1,10 @@
+## 0.101.77
+
+### Patch Changes
+
+- Install proxy 2.108.80, which carries:
+  - Describe how the player observes the first advancing frame with its required audio.
+
 ## 0.101.76
 
 ### Patch Changes
