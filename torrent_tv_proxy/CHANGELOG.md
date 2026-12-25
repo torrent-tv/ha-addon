@@ -1,3 +1,10 @@
+## 0.101.76
+
+### Patch Changes
+
+- Install proxy 2.108.79, which carries:
+  - Subtitles and downloaded parts of a film are now processed with less delay when there are very many subtitle lines or files.
+
 ## 0.101.75
 
 ### Patch Changes
