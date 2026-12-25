@@ -1,3 +1,10 @@
+## 0.101.74
+
+### Patch Changes
+
+- Install proxy 2.108.77, which carries:
+  - A seek to a place right at the start of a stretch of the film, or to its very end, no longer waits without end.
+
 ## 0.101.73
 
 ### Patch Changes
