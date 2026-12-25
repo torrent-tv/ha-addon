@@ -1,3 +1,11 @@
+## 0.103.0
+
+### Minor Changes
+
+- Install proxy 2.111.0, which carries:
+  - The proxy now prepares the videos of a torrent with less repeated work.
+  - The proxy now writes to its log how long the first pieces of picture and sound can take to be ready, judged from what it has observed, or which observation it still lacks.
+
 ## 0.102.2
 
 ### Patch Changes
