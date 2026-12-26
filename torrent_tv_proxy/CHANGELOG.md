@@ -1,3 +1,10 @@
+## 0.103.8
+
+### Patch Changes
+
+- Install proxy 2.111.9, which carries:
+  - The proxy log now shows why reading a finished piece of video takes long on a busy computer.
+
 ## 0.103.7
 
 ### Patch Changes
