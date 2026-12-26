@@ -1,3 +1,12 @@
+## 0.103.6
+
+### Patch Changes
+
+- Install proxy 2.111.7, which carries:
+  - The film no longer starts and then stops at a part just after its first two minutes that is still being made.
+  - Jumping to some moments of a film no longer ends in an error about a gap in the video.
+  - A long film no longer waits minutes to start when it could already play.
+
 ## 0.103.5
 
 ### Patch Changes
