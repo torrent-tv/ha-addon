@@ -1,3 +1,10 @@
+## 0.103.3
+
+### Patch Changes
+
+- Install proxy 2.111.3, which carries:
+  - The film no longer starts too early when the last piece loaded was a small and fast one.
+
 ## 0.103.2
 
 ### Patch Changes
