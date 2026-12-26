@@ -1,3 +1,10 @@
+## 0.103.7
+
+### Patch Changes
+
+- Install proxy 2.111.8, which carries:
+  - After a seek the proxy no longer misjudges how much of its computer an ended encoder used.
+
 ## 0.103.6
 
 ### Patch Changes
