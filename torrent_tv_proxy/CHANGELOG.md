@@ -1,3 +1,10 @@
+## 0.103.10
+
+### Patch Changes
+
+- Install proxy 2.111.10, which carries:
+  - A page can no longer reach the proxy's internal addresses with a specially written path.
+
 ## 0.103.9
 
 ### Patch Changes
