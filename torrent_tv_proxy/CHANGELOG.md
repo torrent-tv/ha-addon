@@ -1,3 +1,10 @@
+## 0.103.13
+
+### Patch Changes
+
+- Install proxy 2.111.11, which carries:
+  - Identify the current viewer action and the proxy's measured contribution to the first-frame wait consistently across file discovery, source statistics and progress replies without turning incomplete measurements into a countdown.
+
 ## 0.103.12
 
 ### Patch Changes
