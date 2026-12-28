@@ -1,3 +1,10 @@
+## 0.103.16
+
+### Patch Changes
+
+- Install proxy 2.111.13, which carries:
+  - A damaged torrent whose size does not match its contents is now refused at once with the reason, instead of leaving the viewer waiting.
+
 ## 0.103.15
 
 ### Patch Changes
