@@ -1,3 +1,10 @@
+## 0.103.15
+
+### Patch Changes
+
+- Install proxy 2.111.12, which carries:
+  - A video file that states a very long duration no longer makes the proxy slow to answer viewers while its reads wait their turn.
+
 ## 0.103.14
 
 ### Patch Changes
