@@ -1,3 +1,10 @@
+## 0.103.30
+
+### Patch Changes
+
+- Install proxy 2.111.28, which carries:
+  - A torrent file of any size is accepted when the proxy has the free memory for it.
+
 ## 0.103.29
 
 ### Patch Changes
