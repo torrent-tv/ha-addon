@@ -1,3 +1,10 @@
+## 0.103.26
+
+### Patch Changes
+
+- Install proxy 2.111.24, which carries:
+  - A film with many peers now takes less memory, because the proxy keeps one copy of the torrent's description for all of them.
+
 ## 0.103.25
 
 ### Patch Changes
