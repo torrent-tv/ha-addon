@@ -1,3 +1,10 @@
+## 0.103.29
+
+### Patch Changes
+
+- Install proxy 2.111.27, which carries:
+  - Keep copied video playing across reordered keyframe cuts by checking the exact admitted pictures and their measured presentation overlap.
+
 ## 0.103.28
 
 ### Patch Changes
