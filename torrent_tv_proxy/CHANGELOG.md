@@ -1,3 +1,10 @@
+## 0.103.28
+
+### Patch Changes
+
+- Install proxy 2.111.26, which carries:
+  - A film or soundtrack file is now read only when its contents are a known picture or sound format, and any other one is refused as a file that cannot be read.
+
 ## 0.103.27
 
 ### Patch Changes
