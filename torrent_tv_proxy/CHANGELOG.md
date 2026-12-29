@@ -1,3 +1,10 @@
+## 0.104.2
+
+### Patch Changes
+
+- Install proxy 2.112.3, which carries:
+  - The proxy tells the server how large a torrent it can take, so that a viewer is sent to a proxy with the memory for it.
+
 ## 0.104.1
 
 ### Patch Changes
