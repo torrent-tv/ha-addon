@@ -1,3 +1,10 @@
+## 0.103.25
+
+### Patch Changes
+
+- Install proxy 2.111.23, which carries:
+  - A film whose soundtrack name holds certain unusual signs now plays.
+
 ## 0.103.24
 
 ### Patch Changes
