@@ -1,3 +1,10 @@
+## 0.103.33
+
+### Patch Changes
+
+- Install proxy 2.111.31, which carries:
+  - Link first-frame diagnostic requests and shared proxy and worker work to each viewer action without changing playback.
+
 ## 0.103.32
 
 ### Patch Changes
