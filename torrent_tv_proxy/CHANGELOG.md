@@ -1,3 +1,11 @@
+## 0.103.31
+
+### Patch Changes
+
+- Install proxy 2.111.30, which carries:
+  - A torrent file that is still being sent no longer keeps other viewers from sending theirs.
+  - When a viewer's connection is lost, the proxy frees the memory of their unfinished requests at once.
+
 ## 0.103.30
 
 ### Patch Changes
