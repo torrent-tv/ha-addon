@@ -1,3 +1,12 @@
+## 0.104.0
+
+### Minor Changes
+
+- Install proxy 2.112.1, which carries:
+  - After a reconnect or a restart of the proxy, the subtitles you chose stay on, without choosing them again.
+  - After a reconnect or a restart of the proxy, playback goes on from the place you chose last, and requests for the place you left no longer get in the way.
+  - Opening another film in the same page now shows its own progress, not that of the film you watched before.
+
 ## 0.103.34
 
 ### Patch Changes
