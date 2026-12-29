@@ -1,3 +1,10 @@
+## 0.105.0
+
+### Minor Changes
+
+- Install proxy 2.113.0, which carries:
+  - Show where an opening waits and how much work is already done in opt-in diagnostics, without changing when playback starts.
+
 ## 0.104.2
 
 ### Patch Changes
