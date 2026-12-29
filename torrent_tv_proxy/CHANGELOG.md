@@ -1,3 +1,11 @@
+## 0.103.18
+
+### Patch Changes
+
+- Install proxy 2.111.16, which carries:
+  - A video whose file gives no usable length now gets the right one, very long recordings play to the end, and a file with an impossible length is reported as one that cannot be read.
+  - Subtitles stored inside a video no longer lose lines in films that are sent to the player in long pieces.
+
 ## 0.103.17
 
 ### Patch Changes
