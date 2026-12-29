@@ -1,3 +1,10 @@
+## 0.103.21
+
+### Patch Changes
+
+- Install proxy 2.111.18, which carries:
+  - Fixed a playback error when opening MP4 files with a delay before the first video frame.
+
 ## 0.103.20
 
 ### Patch Changes
