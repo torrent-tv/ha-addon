@@ -1,3 +1,10 @@
+## 0.104.1
+
+### Patch Changes
+
+- Install proxy 2.112.2, which carries:
+  - The proxy judges the memory of a torrent file by everything in it, not only by its number of files.
+
 ## 0.104.0
 
 ### Minor Changes
