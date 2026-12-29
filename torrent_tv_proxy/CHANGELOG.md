@@ -1,3 +1,10 @@
+## 0.103.27
+
+### Patch Changes
+
+- Install proxy 2.111.25, which carries:
+  - A film opened by a magnet link is now built only from a file list that matches the link.
+
 ## 0.103.26
 
 ### Patch Changes
