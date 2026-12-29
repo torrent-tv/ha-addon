@@ -1,3 +1,11 @@
+## 0.103.23
+
+### Patch Changes
+
+- Install proxy 2.111.21, which carries:
+  - MKV films with no seek index no longer lose subtitle lines because of the order in which the parts of the film are downloaded.
+  - A film whose soundtrack name holds an unusual line break now offers that soundtrack with its whole name, and it can be chosen.
+
 ## 0.103.22
 
 ### Patch Changes
