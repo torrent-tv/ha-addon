@@ -1,3 +1,10 @@
+## 0.103.24
+
+### Patch Changes
+
+- Install proxy 2.111.22, which carries:
+  - Copied video keeps reordered pictures on the correct side of each keyframe cut, so films with those timestamps no longer fail when playback reaches the cut.
+
 ## 0.103.23
 
 ### Patch Changes
