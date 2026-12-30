@@ -1,3 +1,15 @@
+## 0.108.0
+
+### Minor Changes
+
+- Install proxy 2.120.2, which carries:
+  - A page that opens connection channels without end can no longer take the memory of the proxy that serves your film.
+  - After a reconnect or a release of the server, the proxy that serves your film is chosen by what it says of itself now, with no message whose loss leaves the server without it.
+  - A connection to the proxy that serves your film is made also while the server is being released, because the offer and the answer are kept on both sides until they arrive.
+  - When the proxy that serves your film cannot serve a file, another proxy is also found while the server is being released or a connection is renewed, because the question and the answer are kept until they arrive.
+  - The proxy that serves your film takes messages of one form only, so a message it cannot check reaches nothing.
+  - One line in the log about shared facts can no longer grow without limit because of a very long sender name.
+
 ## 0.107.17
 
 ### Patch Changes
