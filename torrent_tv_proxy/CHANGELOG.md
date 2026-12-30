@@ -1,3 +1,11 @@
+## 0.108.4
+
+### Patch Changes
+
+- Install proxy 2.120.7, which carries:
+  - The lines of your proxy's log that say a viewer came, stays or left no longer grow with a very long viewer id.
+  - The proxy no longer fails with an error of its own when a player stops reading a file before its end.
+
 ## 0.108.3
 
 ### Patch Changes
