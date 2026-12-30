@@ -1,3 +1,10 @@
+## 0.106.1
+
+### Patch Changes
+
+- Install proxy 2.114.1, which carries:
+  - A video opened from a magnet link that finds nobody to download from now opens as soon as its .torrent file is added, instead of waiting without end.
+
 ## 0.106.0
 
 ### Minor Changes
