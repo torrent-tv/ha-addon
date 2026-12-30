@@ -1,3 +1,10 @@
+## 0.107.16
+
+### Patch Changes
+
+- Install proxy 2.117.25, which carries:
+  - The proxy now checks the piece numbers, address lists and description sizes that other torrent users send, and takes only what fits the torrent and its own limits.
+
 ## 0.107.15
 
 ### Patch Changes
