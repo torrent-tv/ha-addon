@@ -1,3 +1,10 @@
+## 0.108.1
+
+### Patch Changes
+
+- Install proxy 2.120.3, which carries:
+  - Preserve diagnostics for fragments requested after the first frame and replay exact browser delivery evidence.
+
 ## 0.108.0
 
 ### Minor Changes
