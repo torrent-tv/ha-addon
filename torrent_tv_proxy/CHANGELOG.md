@@ -1,3 +1,11 @@
+## 0.106.0
+
+### Minor Changes
+
+- Install proxy 2.114.0, which carries:
+  - When you open another video, what the proxy was still preparing for the previous one is now dropped, so it can no longer pick a sound your browser cannot play, keep the computer busy or hold back quality changes in the new one.
+  - The proxy now reads which soundtrack you are listening to from your page, so after a restart or a lost connection it goes on sending that one, and a change of soundtrack or quality no longer waits for a moment of the film you have already left.
+
 ## 0.105.0
 
 ### Minor Changes
