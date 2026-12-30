@@ -1,3 +1,11 @@
+## 0.107.4
+
+### Patch Changes
+
+- Install proxy 2.117.8, which carries:
+  - A peer that sends a damaged message about the video description no longer leaves its connection stuck.
+  - A peer that repeats its greeting while the video description is being fetched no longer makes the fetch start over.
+
 ## 0.107.3
 
 ### Patch Changes
