@@ -1,3 +1,10 @@
+## 0.107.7
+
+### Patch Changes
+
+- Install proxy 2.117.11, which carries:
+  - The list of files of a torrent with very many files opens faster.
+
 ## 0.107.6
 
 ### Patch Changes
