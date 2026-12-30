@@ -1,3 +1,11 @@
+## 0.107.12
+
+### Patch Changes
+
+- Install proxy 2.117.20, which carries:
+  - The proxy takes less memory to read torrent data that has numbers as the names of its fields.
+  - The proxy takes less memory for what other people sharing a film send it.
+
 ## 0.107.11
 
 ### Patch Changes
