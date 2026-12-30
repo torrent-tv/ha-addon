@@ -1,3 +1,12 @@
+## 0.107.9
+
+### Patch Changes
+
+- Install proxy 2.117.15, which carries:
+  - Long MP4 films are opened faster and with less memory, films with uncompressed sound now play, and a subtitle that cannot be read no longer keeps the film's other subtitles from showing.
+  - Playing a film takes less of the proxy's memory, the proxy stays responsive while it prepares the next part, and the wait before playback can now be estimated for more films.
+  - The proxy no longer stops responding while it prepares a film whose picture is copied as it is, when many pictures have to be checked.
+
 ## 0.107.8
 
 ### Patch Changes
