@@ -1,3 +1,11 @@
+## 0.106.2
+
+### Patch Changes
+
+- Install proxy 2.114.3, which carries:
+  - A request from the player no longer gets stuck when it describes its own length wrongly.
+  - A request that the computer serving the film turns down is now written in its log with the reason.
+
 ## 0.106.1
 
 ### Patch Changes
