@@ -1,3 +1,10 @@
+## 0.107.17
+
+### Patch Changes
+
+- Install proxy 2.117.26, which carries:
+  - Read a terminal allocation refusal in the delivery log without reporting playback that never started.
+
 ## 0.107.16
 
 ### Patch Changes
