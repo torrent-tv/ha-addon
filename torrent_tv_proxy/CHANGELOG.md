@@ -1,3 +1,13 @@
+## 0.107.0
+
+### Minor Changes
+
+- Install proxy 2.117.0, which carries:
+  - After a short loss of the connection the picture now goes to the quality last asked for, and a session that ended meanwhile is started again at once. This version works only together with the server version that reads this.
+  - The proxy can now send the page a list longer than one message, such as all the subtitle lines of a long film, without holding up a seek.
+  - The chapters of a film now appear as soon as their data has arrived, also after a lost connection. This version works only together with the server version that reads them.
+  - Subtitles from inside a film now keep every line that has been read, each once, also after a lost connection or a restart. This version works only together with the server version that reads them.
+
 ## 0.106.2
 
 ### Patch Changes
