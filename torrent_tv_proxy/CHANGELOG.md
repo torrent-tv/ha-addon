@@ -1,3 +1,10 @@
+## 0.108.3
+
+### Patch Changes
+
+- Install proxy 2.120.5, which carries:
+  - Web addresses named by a link or a torrent file are contacted only when they are public, and their answers are read no further than needed.
+
 ## 0.108.2
 
 ### Patch Changes
