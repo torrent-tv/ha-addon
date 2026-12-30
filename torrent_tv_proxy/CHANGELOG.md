@@ -1,3 +1,12 @@
+## 0.107.3
+
+### Patch Changes
+
+- Install proxy 2.117.6, which carries:
+  - Parts of a film that are already made reach the viewer faster when the proxy's computer is busy.
+  - Parts of a film that are already made start to load sooner when the proxy's computer is busy.
+  - The proxy spends less of its computer's time on watching its own memory.
+
 ## 0.107.2
 
 ### Patch Changes
