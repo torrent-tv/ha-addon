@@ -1,3 +1,10 @@
+## 0.107.2
+
+### Patch Changes
+
+- Install proxy 2.117.3, which carries:
+  - Record stats ownership from the actual source and viewer, including a request that reached the proxy before its seek was adopted, without changing playback.
+
 ## 0.107.1
 
 ### Patch Changes
