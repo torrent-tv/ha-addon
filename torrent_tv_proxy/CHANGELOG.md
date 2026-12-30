@@ -1,3 +1,10 @@
+## 0.107.15
+
+### Patch Changes
+
+- Install proxy 2.117.24, which carries:
+  - A .ts or .m2ts video that has other data before its first packet now plays.
+
 ## 0.107.14
 
 ### Patch Changes
