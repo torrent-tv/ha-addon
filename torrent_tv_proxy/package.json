@@ -1,6 +1,6 @@
 {
   "name": "torrent-tv-ha-addon",
-  "version": "0.107.5",
+  "version": "0.107.6",
   "private": true,
   "description": "Version of the Home Assistant add-on, the proxy it installs and the tools that release it; nothing here is published",
   "license": "UNLICENSED",
