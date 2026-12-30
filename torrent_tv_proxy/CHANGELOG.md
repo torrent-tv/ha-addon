@@ -1,3 +1,10 @@
+## 0.107.11
+
+### Patch Changes
+
+- Install proxy 2.117.18, which carries:
+  - The proxy takes less memory to prepare the next part of a film.
+
 ## 0.107.10
 
 ### Patch Changes
