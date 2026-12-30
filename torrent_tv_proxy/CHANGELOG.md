@@ -1,3 +1,10 @@
+## 0.108.2
+
+### Patch Changes
+
+- Install proxy 2.120.4, which carries:
+  - Preserve exact diagnostics when an existing ordinary native buffer changes soundtrack selection.
+
 ## 0.108.1
 
 ### Patch Changes
