@@ -1,3 +1,10 @@
+## 0.108.5
+
+### Patch Changes
+
+- Install proxy 2.120.8, which carries:
+  - A film you open again now starts playing instead of waiting forever.
+
 ## 0.108.4
 
 ### Patch Changes
