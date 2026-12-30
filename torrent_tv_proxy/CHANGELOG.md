@@ -1,3 +1,11 @@
+## 0.107.1
+
+### Patch Changes
+
+- Install proxy 2.117.2, which carries:
+  - On a computer that is not Linux the proxy now asks the system how much memory it can give, instead of counting only the memory nobody uses at that moment.
+  - The MP3 sound of some older QuickTime films is now recognised as MP3.
+
 ## 0.107.0
 
 ### Minor Changes
