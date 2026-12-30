@@ -1,3 +1,11 @@
+## 0.107.10
+
+### Patch Changes
+
+- Install proxy 2.117.17, which carries:
+  - A torrent is now refused when a file path or name in it points to a parent folder, or when its name is longer than 765 bytes.
+  - Torrent data that states a negative length for a piece of text is now refused.
+
 ## 0.107.9
 
 ### Patch Changes
