@@ -1,3 +1,11 @@
+## 0.107.14
+
+### Patch Changes
+
+- Install proxy 2.117.23, which carries:
+  - The proxy spends less time checking each new part of a film before it is played.
+  - The proxy keeps answering while it prepares a long part of a film.
+
 ## 0.107.13
 
 ### Patch Changes
