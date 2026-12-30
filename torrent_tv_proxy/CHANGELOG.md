@@ -1,3 +1,11 @@
+## 0.107.5
+
+### Patch Changes
+
+- Install proxy 2.117.10, which carries:
+  - Opening a torrent with a very large number of pieces or files no longer freezes the proxy for up to a minute or more while nothing of it is yet downloaded.
+  - The proxy log now states the full delay when the proxy was held up just before or just after a delay reading.
+
 ## 0.107.4
 
 ### Patch Changes
