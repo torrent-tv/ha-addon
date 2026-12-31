@@ -1,3 +1,10 @@
+## 0.109.3
+
+### Patch Changes
+
+- Install proxy 2.121.7, which carries:
+  - When two people watch different parts of one film, the preparation of one part is no longer thrown away because another has just finished.
+
 ## 0.109.2
 
 ### Patch Changes
