@@ -1,3 +1,10 @@
+## 0.110.4
+
+### Patch Changes
+
+- Install proxy 2.123.4, which carries:
+  - Add an explicit bounded audit for large saved typed first-frame captures, preserving native owner records, exact selected-cut evidence, and missing capture or replay proof.
+
 ## 0.110.3
 
 ### Patch Changes
