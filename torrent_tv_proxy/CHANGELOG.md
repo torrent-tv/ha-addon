@@ -1,3 +1,10 @@
+## 0.108.6
+
+### Patch Changes
+
+- Install proxy 2.120.9, which carries:
+  - Keep observed encoder jobs across seek handoffs and report the actual delivery state at each picture and audio observation without borrowing later evidence.
+
 ## 0.108.5
 
 ### Patch Changes
