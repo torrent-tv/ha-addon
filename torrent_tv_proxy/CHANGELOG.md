@@ -1,3 +1,11 @@
+## 0.109.1
+
+### Patch Changes
+
+- Install proxy 2.121.2, which carries:
+  - Two people watching different parts of one film now both get their picture when the proxy can only prepare one part at a time, and one person no longer waits longer when it may prepare two.
+  - Films that are split into long parts now keep a whole part in reserve before they start playing.
+
 ## 0.109.0
 
 ### Minor Changes
