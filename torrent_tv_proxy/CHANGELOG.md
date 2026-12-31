@@ -1,3 +1,13 @@
+## 0.109.2
+
+### Patch Changes
+
+- Install proxy 2.121.6, which carries:
+  - An MP4 file cut short in the middle of its index is now reported as damaged, and the player no longer offers to try it again.
+  - The proxy no longer accepts a diagnostic record of a session retry, which the player never sends.
+  - A check of how much memory messages from peers take no longer fails by chance.
+  - A chapter title with broken text is now reported as damage of the file and no longer as a fault of the proxy.
+
 ## 0.109.1
 
 ### Patch Changes
