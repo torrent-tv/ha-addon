@@ -1,3 +1,11 @@
+## 0.109.4
+
+### Patch Changes
+
+- Install proxy 2.121.9, which carries:
+  - The proxy uses less processor time while a film is playing.
+  - The proxy no longer pauses for up to three quarters of a second when it tells the player how ready the film is.
+
 ## 0.109.3
 
 ### Patch Changes
