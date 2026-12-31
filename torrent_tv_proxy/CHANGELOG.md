@@ -1,3 +1,10 @@
+## 0.110.3
+
+### Patch Changes
+
+- Install proxy 2.123.3, which carries:
+  - Check published readiness, subtitle, advancing-frame and display observations on the exact released trace contract without duplicating retained computation or admitting later evidence into earlier cuts.
+
 ## 0.110.2
 
 ### Patch Changes
