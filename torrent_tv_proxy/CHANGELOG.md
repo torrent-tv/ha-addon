@@ -1,3 +1,10 @@
+## 0.110.2
+
+### Patch Changes
+
+- Install proxy 2.123.2, which carries:
+  - Record which progress requests compute or reuse playback readiness and how required subtitles are read and published in the opt-in opening and seek trace.
+
 ## 0.110.1
 
 ### Patch Changes
