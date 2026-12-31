@@ -1,3 +1,11 @@
+## 0.109.0
+
+### Minor Changes
+
+- Install proxy 2.121.0, which carries:
+  - The proxy now carries the common form in which an error is told to the player.
+  - When something fails, the proxy says so in one standard way and never shows the inner details of the computer it runs on.
+
 ## 0.108.7
 
 ### Patch Changes
