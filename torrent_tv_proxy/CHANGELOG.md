@@ -1,3 +1,11 @@
+## 0.110.0
+
+### Minor Changes
+
+- Install proxy 2.123.0, which carries:
+  - A defect inside the proxy ends one request with an error and a line in the log, where the picture could wait for ever before.
+  - A film whose finished file was removed from the disk or cut short by a power cut is read from the torrent at once, where playback could fail before.
+
 ## 0.109.4
 
 ### Patch Changes
