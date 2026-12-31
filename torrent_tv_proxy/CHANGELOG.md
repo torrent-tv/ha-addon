@@ -1,3 +1,10 @@
+## 0.110.1
+
+### Patch Changes
+
+- Install proxy 2.123.1, which carries:
+  - Add an offline checker for saved first-frame traces that separates what the browser knew at each cut from the evidence available after the action.
+
 ## 0.110.0
 
 ### Minor Changes
