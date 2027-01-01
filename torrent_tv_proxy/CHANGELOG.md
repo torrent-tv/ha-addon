@@ -1,3 +1,9 @@
+## 0.110.6
+
+### Patch Changes
+
+- Update dependencies: none directly; 2 package(s) changed in the lock file.
+
 ## 0.110.5
 
 ### Patch Changes
