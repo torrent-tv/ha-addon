@@ -1,3 +1,10 @@
+## 0.110.10
+
+### Patch Changes
+
+- Install proxy 2.123.8, which carries:
+  - Record the native material publication and exact cue versions so subtitle installation can be joined to the cue records the browser actually used.
+
 ## 0.110.9
 
 ### Patch Changes
