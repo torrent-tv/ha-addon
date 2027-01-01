@@ -1,3 +1,10 @@
+## 0.111.2
+
+### Patch Changes
+
+- Install proxy 2.124.1, which carries:
+  - Index selected offline audit prefixes within independently witnessed native owner windows, preserving exact publication, conflict, capture boundary, loss and source evidence while reusing unchanged aperture slots and exact boundary results under the existing comparison limit. Keep retrospective native checkpoint aperture continuity separate from positively bound missing source measurements, retaining each exact loss and its incomplete verdict. Preserve exact native derived HLS init and alternate audio clock causal relations without treating missing retained playlist evidence as complete. Preserve exact native input-memory allocation and borrower lease lifetimes, unavailable encoder opening and derived residual observations, and causal ReadQueue acquisition order in the offline first-frame trace checker without duplicating resource occupancy or inventing measured service or missing terminals. Preserve exact native opening dispositions, immutable input associations and continued readiness gate observations without inventing repeated work or future evidence. Accept the released contract 0.22.0 in the offline first-frame trace checker, including native checkpoint windows, while retaining forecast prediction records as capture metadata rather than observed work, readiness, or causal proof. Historical contract versions still reject the newer record family.
+
 ## 0.111.1
 
 ### Patch Changes
