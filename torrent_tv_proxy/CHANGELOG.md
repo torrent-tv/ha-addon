@@ -1,3 +1,10 @@
+## 0.110.7
+
+### Patch Changes
+
+- Install proxy 2.123.5, which carries:
+  - Record the exact native proxy clock and route boundaries for traced snapshot requests.
+
 ## 0.110.6
 
 ### Patch Changes
