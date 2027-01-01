@@ -1,3 +1,10 @@
+## 0.110.13
+
+### Patch Changes
+
+- Install proxy 2.123.11, which carries:
+  - Enable native capture checkpoint windows for the verified published contract 0.21.0 in the offline first-frame trace checker, preserving earlier strict manifest validation and exact prospective and resumed audit semantics.
+
 ## 0.110.12
 
 ### Patch Changes
