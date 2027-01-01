@@ -1,3 +1,10 @@
+## 0.110.8
+
+### Patch Changes
+
+- Install proxy 2.123.6, which carries:
+  - Add resumable, bounded offline first-frame trace audits for all selected-action markers, preserving exact proof order and source evidence across checkpoints.
+
 ## 0.110.7
 
 ### Patch Changes
