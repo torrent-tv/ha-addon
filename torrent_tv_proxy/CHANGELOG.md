@@ -1,3 +1,10 @@
+## 0.111.0
+
+### Minor Changes
+
+- Install proxy 2.124.0, which carries:
+  - Record immutable forecast cuts and exact operation outcomes, with an offline report that separates local error from inherited delay where evidence allows.
+
 ## 0.110.13
 
 ### Patch Changes
