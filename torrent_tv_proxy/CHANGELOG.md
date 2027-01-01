@@ -1,3 +1,10 @@
+## 0.111.5
+
+### Patch Changes
+
+- Install proxy 2.124.4, which carries:
+  - The qualities offered for a film now account for how heavy its video format is for the proxy to decode, so HEVC films are not offered more than it can play smoothly and XviD films are not refused qualities it can.
+
 ## 0.111.4
 
 ### Patch Changes
