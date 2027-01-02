@@ -1,3 +1,10 @@
+## 0.112.2
+
+### Patch Changes
+
+- Install proxy 2.125.2, which carries:
+  - Use the real source registry in route tests.
+
 ## 0.112.1
 
 ### Patch Changes
