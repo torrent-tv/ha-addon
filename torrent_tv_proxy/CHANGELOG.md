@@ -1,3 +1,10 @@
+## 0.112.4
+
+### Patch Changes
+
+- Install proxy 2.125.7, which carries:
+  - Check that packet and media indexes use and return their memory correctly, including when a read pauses or retries.
+
 ## 0.112.3
 
 ### Patch Changes
