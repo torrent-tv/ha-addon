@@ -1,3 +1,10 @@
+## 0.112.5
+
+### Patch Changes
+
+- Install proxy 2.125.8, which carries:
+  - Check that served media retains its own position while playback keeps the published timeline.
+
 ## 0.112.4
 
 ### Patch Changes
