@@ -1,3 +1,13 @@
+## 0.112.3
+
+### Patch Changes
+
+- Install proxy 2.125.6, which carries:
+  - Playback delivery tests now check that audio fragments follow the published playlist when the encoder uses corrected timing.
+  - A jump to another place in a large AVI film no longer waits forever for its sound.
+  - A large AVI film first gets what it needs to start and then the rest of its index, so a jump far ahead waits less.
+  - A version that npm holds back no longer stops the release of the versions after it.
+
 ## 0.112.2
 
 ### Patch Changes
